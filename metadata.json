@@ -1,0 +1,6 @@
+{
+  "name": "EROS - 특수작전사령부",
+  "description": "2026년 대한민국 배경 큐피드 특수작전사령부(EROS) 요원 소개, 세계관, 대한민국 거점 지휘 지도, RP HUD Generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
